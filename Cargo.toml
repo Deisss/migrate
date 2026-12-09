@@ -2,7 +2,7 @@
 name = "migrate"
 version = "0.1.6"
 authors = ["Deisss <deisss@free.fr>"]
-edition = "2018"
+edition = "2021"
 license = "MIT"
 keywords = ["database", "migration", "migrate", "mysql", "postgres", "postgresql", "sqlite"]
 categories = ["command-line-utilities", "development-tools"]
@@ -19,12 +19,14 @@ postgres-native-tls = "0.5.2"
 postgres = "0.19.12"
 rusqlite = { version = "0.38", features = ["bundled"] }
 mysql = "27"
-slog = "2.8"
+slog = { version = "2.8", features = ["release_max_level_debug"] }
 slog-async = "2.8"
 slog-term = "2.9.2"
 chrono = "0.4"
 md5 = "0.8"
 console = "0.16"
+thiserror = "2"
+serde = "1"
 
 [profile.release]
 opt-level = 'z'
